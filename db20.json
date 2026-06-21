@@ -1,0 +1,190 @@
+{
+  "spareParts": [
+    {
+      "id": 1,
+      "name": "Engine Piston",
+      "category": "Engine",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zuiger.JPG",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Zuiger.JPG"
+    },
+    {
+      "id": 2,
+      "name": "Brake Pad Set",
+      "category": "Brakes",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brake_pads.JPG",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0 - Attribution: Amm105",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Brake_pads.JPG"
+    },
+    {
+      "id": 3,
+      "name": "Oil Filter",
+      "category": "Engine",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Oil_filter.JPG",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Oil_filter.JPG"
+    },
+    {
+      "id": 4,
+      "name": "Spark Plug",
+      "category": "Engine",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Spark_plugs.jpg",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 2.0 - Attribution: Aidan Wojtas",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Spark_plugs.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Radiator Hose",
+      "category": "Cooling System",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Automobile_radiator.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Automobile_radiator.jpg",
+      "note": "FALLBACK: no specific radiator hose photo confirmed. Shows a radiator, not a hose. User accepted this approximation."
+    },
+    {
+      "id": 6,
+      "name": "Timing Belt",
+      "category": "Engine",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2001_honda_accord_timing_belt-terabass.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2001_honda_accord_timing_belt-terabass.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Alternator",
+      "category": "Electrical",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Automotive_alternator.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Automotive_alternator.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Car Battery",
+      "category": "Electrical",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Photo-CarBattery.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Photo-CarBattery.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Brake Disc / Rotor",
+      "category": "Brakes",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Disc_brake_worn-out_rotor.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Disc_brake_worn-out_rotor.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Air Filter",
+      "category": "Engine",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dirty-air-filter.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dirty-air-filter.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Fuel Filter",
+      "category": "Engine",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Just_a_fuel_filter...(22493933238).jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Just_a_fuel_filter...(22493933238).jpg",
+      "note": "Filename includes special characters (ellipsis, parentheses) - test this URL carefully before relying on it."
+    },
+    {
+      "id": 12,
+      "name": "Shock Absorber",
+      "category": "Suspension",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Federbein.JPG",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Federbein.JPG"
+    },
+    {
+      "id": 13,
+      "name": "Wheel Bearing",
+      "category": "Suspension",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bearing_01.JPG",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bearing_01.JPG",
+      "note": "FALLBACK: generic roller bearing photo, not confirmed automotive-wheel-specific."
+    },
+    {
+      "id": 14,
+      "name": "Clutch Disc",
+      "category": "Drivetrain",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Clutch-c.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Clutch-c.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Radiator",
+      "category": "Cooling System",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Automobile_radiator.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Automobile_radiator.jpg",
+      "note": "Same image as id 5 (Radiator Hose) since that entry is itself a radiator fallback. Consider replacing one to avoid duplicate images."
+    },
+    {
+      "id": 16,
+      "name": "Fan Belt / Serpentine Belt",
+      "category": "Engine",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen_Beetle-Engine.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Volkswagen_Beetle-Engine.jpg",
+      "note": "FALLBACK: shows a full engine bay with belt visible, not a standalone belt product photo."
+    },
+    {
+      "id": 17,
+      "name": "Headlight Assembly",
+      "category": "Electrical",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes_S-Class_LED_Headlight_(W222).jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mercedes_S-Class_LED_Headlight_(W222).jpg"
+    },
+    {
+      "id": 18,
+      "name": "Exhaust Muffler",
+      "category": "Exhaust",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Exhaust_pipe_muffler.JPG",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Exhaust_pipe_muffler.JPG"
+    },
+    {
+      "id": 19,
+      "name": "Brake Caliper",
+      "category": "Brakes",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brembo_Disc_brake.jpg",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Brembo_Disc_brake.jpg",
+      "note": "Photo shows disc + caliper together, caliper is the visible clamp component."
+    },
+    {
+      "id": 20,
+      "name": "Water Pump",
+      "category": "Cooling System",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_Pump.JPG",
+      "source": "Wikimedia Commons",
+      "license": "verify on file page",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Water_Pump.JPG"
+    }
+  ]
+}
